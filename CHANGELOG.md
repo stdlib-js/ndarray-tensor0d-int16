@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-21)
+## Unreleased (2026-12-08)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`a54e235`](https://github.com/stdlib-js/stdlib/commit/a54e235ba9ae65129863ba555b93f44aad2fc5d1) - **docs:** update related packages sections [(#17098)](https://github.com/stdlib-js/stdlib/pull/17098) _(by stdlib-bot)_
 -   [`96c32d8`](https://github.com/stdlib-js/stdlib/commit/96c32d8950936f81982432d03c5d086c57e8129b) - **feat:** add `ndarray/tensor0d/int16` _(by Athan Reines)_
 
 </details>
